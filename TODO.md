@@ -62,6 +62,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): no logo: Google's brand terms (https://about.google/brand-resource-center/brand-terms/) require an approved permission request for any Google Brand Feature; owner Google LLC read there and on https://store.google.com/.
 - **Version 0.1.0 set by hand** in `package.json`, `package-lock.json`, the
   manifest and the `docker_image` tag (`ghcr.io/lm1lc3n7/gladys-nest-protect:0.1.0`);
   the first patch release gives 0.1.1. `test/manifest.test.js` checks the

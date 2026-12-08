@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for Google Nest in the README, docs and third-party notices
+
 ## [0.1.3] - 2026-12-03
 
 ### Security

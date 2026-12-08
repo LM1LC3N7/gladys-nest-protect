@@ -62,3 +62,5 @@ SOFTWARE.
 - [homebridge-nest](https://github.com/chrisjshull/homebridge-nest), credited
   by ha-nest-protect for the research behind this API; no code of it was
   read or taken for this port.
+
+Google, Google Nest and Nest Protect, and their logos, are trademarks of Google LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by Google LLC.

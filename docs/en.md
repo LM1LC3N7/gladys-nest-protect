@@ -173,3 +173,5 @@ cookies, nor your e-mail. The logs hold none of them. Nothing is sent
 anywhere but to Google (`accounts.google.com`,
 `nestauthproxyservice-pa.googleapis.com`) and Nest (`home.nest.com` and its
 `*.nest.com` servers).
+
+Google, Google Nest and Nest Protect, and their logos, are trademarks of Google LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by Google LLC.

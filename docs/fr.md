@@ -177,3 +177,5 @@ l'issue_token, les cookies, ni votre e-mail. Les journaux n'en contiennent
 aucun. Rien n'est envoyé ailleurs qu'à Google (`accounts.google.com`,
 `nestauthproxyservice-pa.googleapis.com`) et Nest (`home.nest.com` et ses
 serveurs `*.nest.com`).
+
+Google, Google Nest et Nest Protect, ainsi que leurs logos, sont des marques de Google LLC. Cette intégration est non officielle, sans lien avec Google LLC ni approuvée par Google LLC.
